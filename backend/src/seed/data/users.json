@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Rishav Admin",
+    "email": "admin@wanderly.com",
+    "role": "admin",
+    "phone": "9811100001",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    "bio": "Platform admin managing users, providers, and bookings.",
+    "isActive": true
+  },
+  {
+    "name": "Vikram Singh",
+    "email": "provider@wanderly.com",
+    "role": "provider",
+    "phone": "9829011122",
+    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+    "bio": "Organizing budget-friendly heritage and city trips in Rajasthan and Karnataka.",
+    "isActive": true,
+    "providerProfile": {
+      "businessName": "Jaipur Backpackers",
+      "description": "Weekend fort tours, budget haveli stays, and local food walks.",
+      "website": "https://jaipurbackpackers.in",
+      "verificationStatus": "approved"
+    }
+  },
+  {
+    "name": "Tenzing Negi",
+    "email": "himalayan@wanderly.com",
+    "role": "provider",
+    "phone": "9816022233",
+    "avatarUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80",
+    "bio": "Running group trips, camps, and rafting in Himachal, Uttarakhand, and Ladakh.",
+    "isActive": true,
+    "providerProfile": {
+      "businessName": "North Hills Trips",
+      "description": "Student group tours, river rafting, and mountain camps across North India.",
+      "website": "https://northhillstrips.in",
+      "verificationStatus": "approved"
+    }
+  },
+  {
+    "name": "Lakshmi Nair",
+    "email": "coastal@wanderly.com",
+    "role": "provider",
+    "phone": "9847033344",
+    "avatarUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    "bio": "Helping travellers plan Goa, Kerala, and Andaman beach trips.",
+    "isActive": true,
+    "providerProfile": {
+      "businessName": "Coastline Escapes",
+      "description": "Beach stays, houseboats, kayaking, and island packages in South & West India.",
+      "website": "https://coastlineescapes.in",
+      "verificationStatus": "approved"
+    }
+  },
+  {
+    "name": "Siddharth Joshi",
+    "email": "heritage.pending@wanderly.com",
+    "role": "provider",
+    "phone": "9822044455",
+    "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+    "bio": "Starting a small weekend tour group for Hampi and Badami.",
+    "isActive": true,
+    "providerProfile": {
+      "businessName": "Hampi Weekend Walks",
+      "description": "Small student-friendly ruins & cycling tours in Hampi.",
+      "website": "https://hampiwalks.in",
+      "verificationStatus": "pending"
+    }
+  },
+  {
+    "name": "Aman Verma",
+    "email": "traveller@wanderly.com",
+    "role": "traveller",
+    "phone": "9876543210",
+    "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80",
+    "bio": "Final year CS student who loves weekend road trips and mountains.",
+    "isActive": true,
+    "preferences": {
+      "interests": ["Adventure", "Hill Station", "Beach"],
+      "budgetRange": "₹1,500 - ₹3,500/day",
+      "preferredSeason": "Winter"
+    },
+    "savedTravellers": []
+  },
+  {
+    "name": "Priya Menon",
+    "email": "priya@wanderly.com",
+    "role": "traveller",
+    "phone": "9840155566",
+    "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+    "bio": "College photographer exploring ghats, cafes, and beaches.",
+    "isActive": true,
+    "preferences": {
+      "interests": ["Beach", "Heritage"],
+      "budgetRange": "₹1,500 - ₹3,000/day",
+      "preferredSeason": "Winter"
+    },
+    "savedTravellers": [
+      { "name": "Priya Menon", "age": 20, "relation": "Self" }
+    ]
+  },
+  {
+    "name": "Rohan Kulkarni",
+    "email": "rohan@wanderly.com",
+    "role": "traveller",
+    "phone": "9823066677",
+    "avatarUrl": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80",
+    "bio": "Always down for trekking, rafting, and Ladakh bike rides.",
+    "isActive": true,
+    "preferences": {
+      "interests": ["Adventure", "Hill Station"],
+      "budgetRange": "₹2,000 - ₹4,500/day",
+      "preferredSeason": "Summer"
+    },
+    "savedTravellers": [
+      { "name": "Rohan Kulkarni", "age": 22, "relation": "Self" },
+      { "name": "Neha Patil", "age": 21, "relation": "Friend" }
+    ]
+  },
+  {
+    "name": "Sneha Gupta",
+    "email": "sneha@wanderly.com",
+    "role": "traveller",
+    "phone": "9845077788",
+    "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    "bio": "Love quiet hill stations, tea gardens, and sunset spots.",
+    "isActive": true,
+    "preferences": {
+      "interests": ["Nature", "Hill Station"],
+      "budgetRange": "₹2,000 - ₹4,000/day",
+      "preferredSeason": "Winter"
+    },
+    "savedTravellers": [
+      { "name": "Sneha Gupta", "age": 21, "relation": "Self" }
+    ]
+  },
+  {
+    "name": "Kabir Sharma",
+    "email": "kabir@wanderly.com",
+    "role": "traveller",
+    "phone": "9810288899",
+    "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "bio": "Budget backpacker travelling between semesters.",
+    "isActive": true,
+    "preferences": {
+      "interests": ["Heritage", "Spiritual"],
+      "budgetRange": "₹1,200 - ₹2,500/day",
+      "preferredSeason": "Winter"
+    },
+    "savedTravellers": [
+      { "name": "Kabir Sharma", "age": 20, "relation": "Self" }
+    ]
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "state": "Rajasthan",
+    "region": "West",
+    "shortDescription": "Forts, pink city streets, rooftop cafes, and budget markets.",
+    "description": "Jaipur is super easy for a 2-3 day weekend trip. Check out Amer Fort in the morning, click photos at Hawa Mahal, watch sunset from Nahargarh Fort, and try kachori and lassi in the old city.",
+    "coverImage": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Hawa Mahal street view"
+      }
+    ],
+    "categories": ["Heritage", "City"],
+    "bestSeason": ["Winter", "Autumn"],
+    "bestTimeToVisit": "Oct to Mar",
+    "avgBudgetPerDay": 1800,
+    "highlights": ["Amer Fort", "Hawa Mahal", "Nahargarh Sunset", "Bapu Bazaar"],
+    "coordinates": { "lat": 26.9124, "lng": 75.7873 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Goa",
+    "slug": "goa",
+    "state": "Goa",
+    "region": "West",
+    "shortDescription": "Beaches, scooter rides, forts, and chill shacks with friends.",
+    "description": "The classic college group trip spot. Rent a scooter, explore Chapora and Aguada forts, hang out at Anjuna or Palolem beach, and check out the colourful lanes in Panjim.",
+    "coverImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Goa beach palms"
+      }
+    ],
+    "categories": ["Beach", "Adventure", "Heritage"],
+    "bestSeason": ["Winter", "Autumn"],
+    "bestTimeToVisit": "Nov to Feb",
+    "avgBudgetPerDay": 2200,
+    "highlights": ["Palolem Beach", "Fontainhas", "Dudhsagar Falls", "Chapora Fort"],
+    "coordinates": { "lat": 15.2993, "lng": 74.124 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Munnar",
+    "slug": "munnar",
+    "state": "Kerala",
+    "region": "South",
+    "shortDescription": "Green tea hills, misty viewpoints, and cool weather.",
+    "description": "Great chill hill station in Kerala with endless tea gardens and winding roads. Wake up early for the Kolukkumalai sunrise jeep ride and stop by Echo Point and Mattupetty Dam.",
+    "coverImage": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Munnar tea estates"
+      }
+    ],
+    "categories": ["Hill Station", "Nature", "Wildlife"],
+    "bestSeason": ["Winter", "Autumn", "Spring"],
+    "bestTimeToVisit": "Sep to Mar",
+    "avgBudgetPerDay": 1900,
+    "highlights": ["Kolukkumalai", "Tea Museum", "Top Station", "Mattupetty Dam"],
+    "coordinates": { "lat": 10.0889, "lng": 77.0595 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "shortDescription": "Morning boat rides on the Ganga, ghats, and amazing street food.",
+    "description": "Walk along the ghats from Assi to Dashashwamedh, catch the evening Ganga Aarti, take an early boat ride at sunrise, and try Banarasi lassi and kachori in the lanes.",
+    "coverImage": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Varanasi morning boats"
+      }
+    ],
+    "categories": ["Spiritual", "Heritage", "City"],
+    "bestSeason": ["Winter", "Autumn"],
+    "bestTimeToVisit": "Nov to Feb",
+    "avgBudgetPerDay": 1400,
+    "highlights": ["Dashashwamedh Ghat", "Sunrise Boat", "Assi Ghat", "Sarnath"],
+    "coordinates": { "lat": 25.3176, "lng": 82.9739 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Leh-Ladakh",
+    "slug": "leh-ladakh",
+    "state": "Ladakh",
+    "region": "North",
+    "shortDescription": "Mountain passes, Pangong Lake, Nubra sand dunes, and monasteries.",
+    "description": "Bucket-list summer road trip. Cross Khardung La, camp near Pangong Tso, ride ATVs or camels in Nubra Valley, and spend your first day resting in Leh to acclimatize.",
+    "coverImage": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Pangong Lake view"
+      }
+    ],
+    "categories": ["Adventure", "Hill Station", "Nature"],
+    "bestSeason": ["Summer", "Autumn"],
+    "bestTimeToVisit": "May to Sep",
+    "avgBudgetPerDay": 3200,
+    "highlights": ["Pangong Lake", "Nubra Valley", "Khardung La", "Thiksey Monastery"],
+    "coordinates": { "lat": 34.1526, "lng": 77.5771 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Manali",
+    "slug": "manali",
+    "state": "Himachal Pradesh",
+    "region": "North",
+    "shortDescription": "Snow views, Old Manali cafes, Atal Tunnel, and paragliding.",
+    "description": "Easy overnight bus trip from Delhi. Stay in a hostel in Old Manali, go paragliding in Solang Valley, cross Atal Tunnel to Sissu, and chill by the Beas river.",
+    "coverImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Snow peaks near Manali"
+      }
+    ],
+    "categories": ["Hill Station", "Adventure", "Nature"],
+    "bestSeason": ["Summer", "Winter", "Spring"],
+    "bestTimeToVisit": "Mar to Jun & Dec to Feb",
+    "avgBudgetPerDay": 1700,
+    "highlights": ["Solang Valley", "Old Manali", "Hadimba Temple", "Atal Tunnel"],
+    "coordinates": { "lat": 32.2432, "lng": 77.1892 },
+    "isFeatured": false,
+    "status": "active"
+  },
+  {
+    "name": "Kerala Backwaters",
+    "slug": "kerala-backwaters",
+    "state": "Kerala",
+    "region": "South",
+    "shortDescription": "Alleppey houseboats, coconut canals, and peaceful lagoons.",
+    "description": "Spend a relaxed night on a wooden houseboat in Alleppey or go kayaking through narrow village canals at sunrise with fresh Kerala meals onboard.",
+    "coverImage": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Alleppey houseboat"
+      }
+    ],
+    "categories": ["Nature", "Beach"],
+    "bestSeason": ["Winter", "Autumn", "Monsoon"],
+    "bestTimeToVisit": "Oct to Mar",
+    "avgBudgetPerDay": 2600,
+    "highlights": ["Alleppey Houseboat", "Vembanad Lake", "Shikara Ride", "Marari Beach"],
+    "coordinates": { "lat": 9.4981, "lng": 76.3388 },
+    "isFeatured": true,
+    "status": "active"
+  },
+  {
+    "name": "Rishikesh",
+    "slug": "rishikesh",
+    "state": "Uttarakhand",
+    "region": "North",
+    "shortDescription": "River rafting, riverside camping, Laxman Jhula, and cafes.",
+    "description": "Best weekend adventure spot near Delhi. Do the 16 km Shivpuri Ganga rafting run with cliff jumping, camp by the river, and attend evening Ganga Aarti at Triveni Ghat.",
+    "coverImage": "https://images.unsplash.com/photo-1589793907316-f94025b46850?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1589793907316-f94025b46850?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Bridge over the Ganges"
+      }
+    ],
+    "categories": ["Spiritual", "Adventure", "Nature"],
+    "bestSeason": ["Spring", "Autumn", "Winter"],
+    "bestTimeToVisit": "Feb to May & Sep to Nov",
+    "avgBudgetPerDay": 1500,
+    "highlights": ["Ganga Rafting", "Riverside Camp", "Triveni Ghat", "Beatles Ashram"],
+    "coordinates": { "lat": 30.0869, "lng": 78.2676 },
+    "isFeatured": false,
+    "status": "active"
+  },
+  {
+    "name": "Udaipur",
+    "slug": "udaipur",
+    "state": "Rajasthan",
+    "region": "West",
+    "shortDescription": "Lakes, City Palace, boat rides, and sunset hills.",
+    "description": "Super scenic lake city in Rajasthan. Visit City Palace, take a sunset boat ride on Lake Pichola, hike up to Karni Mata or Bahubali Hills, and eat by Ambrai Ghat.",
+    "coverImage": "https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Lake Pichola view"
+      }
+    ],
+    "categories": ["Heritage", "City", "Nature"],
+    "bestSeason": ["Winter", "Autumn"],
+    "bestTimeToVisit": "Oct to Mar",
+    "avgBudgetPerDay": 2100,
+    "highlights": ["Lake Pichola", "City Palace", "Bahubali Hills", "Ambrai Ghat"],
+    "coordinates": { "lat": 24.5854, "lng": 73.7125 },
+    "isFeatured": false,
+    "status": "active"
+  },
+  {
+    "name": "Andaman",
+    "slug": "andaman",
+    "state": "Andaman & Nicobar Islands",
+    "region": "Islands",
+    "shortDescription": "Clear blue beaches, scuba diving, and island ferries.",
+    "description": "Take a ferry from Port Blair to Havelock Island, watch sunset at Radhanagar Beach, try beginner scuba diving at Nemo Reef, and visit Cellular Jail.",
+    "coverImage": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Havelock blue water"
+      }
+    ],
+    "categories": ["Beach", "Adventure", "Nature"],
+    "bestSeason": ["Winter", "Spring"],
+    "bestTimeToVisit": "Nov to Apr",
+    "avgBudgetPerDay": 3400,
+    "highlights": ["Radhanagar Beach", "Elephant Beach", "Neil Island", "Cellular Jail"],
+    "coordinates": { "lat": 11.7401, "lng": 92.6586 },
+    "isFeatured": false,
+    "status": "active"
+  },
+  {
+    "name": "Darjeeling",
+    "slug": "darjeeling",
+    "state": "West Bengal",
+    "region": "East",
+    "shortDescription": "Toy train rides, Tiger Hill sunrise, momos, and tea gardens.",
+    "description": "Catch the early morning sunrise over Kanchenjunga at Tiger Hill, ride the heritage Toy Train through Batasia Loop, and grab hot momos along Mall Road.",
+    "coverImage": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Darjeeling hills"
+      }
+    ],
+    "categories": ["Hill Station", "Heritage", "Nature"],
+    "bestSeason": ["Spring", "Autumn", "Winter"],
+    "bestTimeToVisit": "Mar to May & Oct to Dec",
+    "avgBudgetPerDay": 1700,
+    "highlights": ["Tiger Hill", "Toy Train", "Batasia Loop", "Mall Road"],
+    "coordinates": { "lat": 27.041, "lng": 88.2663 },
+    "isFeatured": false,
+    "status": "active"
+  },
+  {
+    "name": "Hampi",
+    "slug": "hampi",
+    "state": "Karnataka",
+    "region": "South",
+    "shortDescription": "Ancient stone temples, boulder sunsets, and cycle trails.",
+    "description": "Super fun overnight train trip from Bengaluru. Rent a cycle or moped to see Vittala Temple's stone chariot, watch sunset from Matanga Hill, and try a coracle river ride.",
+    "coverImage": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Vittala Temple Stone Chariot"
+      }
+    ],
+    "categories": ["Heritage", "Adventure", "Spiritual"],
+    "bestSeason": ["Winter", "Autumn"],
+    "bestTimeToVisit": "Oct to Feb",
+    "avgBudgetPerDay": 1300,
+    "highlights": ["Vittala Temple", "Virupaksha Temple", "Matanga Hill", "Coracle Ride"],
+    "coordinates": { "lat": 15.335, "lng": 76.46 },
+    "isFeatured": false,
+    "status": "active"
+  }
+]

@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-canvas: 248 247 242;
+  --color-surface: 255 255 255;
+  --color-border: 229 226 217;
+  --color-primary: 22 78 99;
+  --color-primary-hover: 40 124 142;
+  --color-primary-light: 224 242 241;
+  --color-accent: 214 173 96;
+  --color-accent-hover: 184 142 61;
+  --color-accent-light: 254 243 199;
+  --color-ink: 32 43 51;
+  --color-muted: 91 103 112;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-canvas: 11 18 32;
+  --color-surface: 30 41 59;
+  --color-border: 46 59 82;
+  --color-primary: 14 165 168;
+  --color-primary-hover: 20 184 166;
+  --color-primary-light: 19 78 74;
+  --color-accent: 251 191 36;
+  --color-accent-hover: 245 158 11;
+  --color-accent-light: 69 26 3;
+  --color-ink: 248 250 252;
+  --color-muted: 148 163 184;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply font-sans bg-canvas text-ink transition-colors duration-200;
+    overflow-x: clip;
+  }
+
+  select,
+  select option {
+    background-color: rgb(var(--color-surface));
+    color: rgb(var(--color-ink));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-subtle-border rounded-2xl shadow-sm;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-primary/40;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-subtle-border bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25;
+  }
+}

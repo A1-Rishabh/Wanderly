@@ -1,0 +1,106 @@
+[
+  {
+    "bookingRef": "WBK-20261102-1005",
+    "userEmail": "priya@wanderly.com",
+    "packageSlug": "varanasi-ghats-sarnath-3-day-trip",
+    "startDate": "2026-11-02",
+    "travellers": [
+      { "name": "Priya Menon", "age": 20 }
+    ],
+    "contact": {
+      "phone": "9840155566",
+      "email": "priya@wanderly.com",
+      "specialRequests": "Morning boat front seat if possible"
+    },
+    "status": "Completed",
+    "paymentMethod": "upi",
+    "paymentStatus": "Paid",
+    "transactionId": "TXN-886701",
+    "review": {
+      "rating": 5,
+      "title": "Amazing sunrise photos on the ghats",
+      "comment": "Super friendly guide and clean guesthouse right near the ghats. Totally worth the price."
+    }
+  },
+  {
+    "bookingRef": "WBK-20261020-1006",
+    "userEmail": "rohan@wanderly.com",
+    "packageSlug": "rishikesh-16km-ganga-river-rafting",
+    "startDate": "2026-10-20",
+    "travellers": [
+      { "name": "Rohan Kulkarni", "age": 22 },
+      { "name": "Neha Patil", "age": 21 }
+    ],
+    "contact": {
+      "phone": "9823066677",
+      "email": "rohan@wanderly.com",
+      "specialRequests": ""
+    },
+    "status": "Completed",
+    "paymentMethod": "card",
+    "paymentStatus": "Paid",
+    "transactionId": "TXN-885120",
+    "review": {
+      "rating": 4,
+      "title": "Insane rapids and super fun guides",
+      "comment": "16km rafting was crazy fun! Cliff jump and Maggi stop midway were awesome."
+    }
+  },
+  {
+    "bookingRef": "WBK-20270305-1007",
+    "userEmail": "sneha@wanderly.com",
+    "packageSlug": "andaman-5-day-island-hopping-package",
+    "startDate": "2027-03-05",
+    "travellers": [
+      { "name": "Sneha Gupta", "age": 21 }
+    ],
+    "contact": {
+      "phone": "9845077788",
+      "email": "sneha@wanderly.com",
+      "specialRequests": ""
+    },
+    "status": "Confirmed",
+    "paymentMethod": "card",
+    "paymentStatus": "Paid",
+    "transactionId": "TXN-907882"
+  },
+  {
+    "bookingRef": "WBK-20270125-1008",
+    "userEmail": "kabir@wanderly.com",
+    "packageSlug": "hampi-weekend-ruins-cycle-tour",
+    "startDate": "2027-01-25",
+    "travellers": [
+      { "name": "Kabir Sharma", "age": 20 }
+    ],
+    "contact": {
+      "phone": "9810288899",
+      "email": "kabir@wanderly.com",
+      "specialRequests": ""
+    },
+    "status": "Cancelled",
+    "paymentMethod": "upi",
+    "paymentStatus": "Refunded",
+    "transactionId": "TXN-902119",
+    "cancellationReason": "Exam dates clashed, moving to next month"
+  },
+  {
+    "bookingRef": "WBK-20270214-1009",
+    "userEmail": "rohan@wanderly.com",
+    "packageSlug": "leh-nubra-pangong-6-day-group-trip",
+    "startDate": "2027-02-14",
+    "travellers": [
+      { "name": "Rohan Kulkarni", "age": 22 },
+      { "name": "Neha Patil", "age": 21 }
+    ],
+    "contact": {
+      "phone": "9823066677",
+      "email": "rohan@wanderly.com",
+      "specialRequests": ""
+    },
+    "status": "Rejected",
+    "paymentMethod": "netbanking",
+    "paymentStatus": "Refunded",
+    "transactionId": "TXN-903305",
+    "rejectionReason": "Mountain passes are snowed out in February; please pick May-September dates."
+  }
+]
